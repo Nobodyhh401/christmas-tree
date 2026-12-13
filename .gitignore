@@ -1,0 +1,6 @@
+# built page with your photos inside — keep private
+site/
+# music isn't redistributed
+*.mp3
+*.m4a
+.DS_Store
